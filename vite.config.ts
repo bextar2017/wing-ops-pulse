@@ -4,6 +4,6 @@ import { viteSingleFile } from 'vite-plugin-singlefile';
 export default defineConfig({
   plugins: [react(), viteSingleFile()],
   base: './',
-  build: { target: 'es2020', assetsInlineLimit: 100000000, cssCodeSplit: false, minify: false },
+  build: { target: 'es2020', assetsInlineLimit: 100000000, cssCodeSplit: false, minify: true },
   test: { environment: 'jsdom', globals: true, setupFiles: ['./src/test-setup.ts'] },
 } as any);
